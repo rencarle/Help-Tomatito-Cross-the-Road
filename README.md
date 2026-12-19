@@ -6,3 +6,5 @@ I need to figure out where the music and sound is from. It has been a while sinc
 This is based on an old joke about Tomatito needing to cross the store and getting run over in the process. His sister asks him, "Tomatito, what happened?" He answers, "I turned into ketchup!"
 
 The joke sounds better in Spanish and is likely funnier to toddlers.
+
+[Play here.](https://rencarle.github.io/Help-Tomatito-Cross-the-Road/)
